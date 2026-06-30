@@ -78,10 +78,8 @@ This project was completed as part of the **Frontend Mentor** challenges to impr
 
 ##  Screenshot
 
-![screenshot](./images/screenshot.png)
-![screenshot](./images/screenshot2.png)
-
-
+![Screenshot](./screenshot.png)
+![Screenshot](./screenshot2.png)
 
 
 
