@@ -76,17 +76,12 @@ I solved these challenges using **Flexbox**, **max-width**, **align-self**, and 
 
 This project was completed as part of the **Frontend Mentor** challenges to improve my HTML and CSS skills.
 
- # Screenshot
-<img width="1865" height="921" alt="screenshot" src="https://github.com/user-attachments/assets/81c70650-2de1-4303-8e08-f86878e500f3" />
+##  Screenshot
 
-<img width="1833" height="868" alt="screenshot2" src="https://github.com/user-attachments/assets/5617f79e-5b9d-4e17-a0db-d5c00b1a9885" />
-
-
+![screenshot](./images/screenshot.png)
+![screenshot](./images/screenshot2.png)
 
 
 
 
 
-> Replace the placeholder below with your own project screenshot.
-
-![Project Screenshot](./screenshot.png)
